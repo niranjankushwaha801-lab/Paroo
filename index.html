@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Some Special💖</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Segoe UI;
+background:linear-gradient(135deg,#ffc0cb,#ff9aa2);
+text-align:center;
+color:white;
+overflow:hidden;
+}
+
+.card{
+
+background:rgba(255,255,255,0.25);
+padding:30px;
+border-radius:25px;
+width:90%;
+max-width:500px;
+box-shadow:0px 15px 30px rgba(0,0,0,0.3);
+
+}
+
+button{
+
+padding:12px 25px;
+margin:10px;
+border:none;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+
+}
+
+.yes{
+
+background:#ff4d6d;
+color:white;
+
+}
+
+.no{
+
+background:gray;
+color:white;
+
+}
+
+p{
+
+font-size:18px;
+line-height:1.6;
+
+}
+
+.emoji{
+
+font-size:60px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card" id="card">
+
+<div class="emoji">
+🐼🌹
+</div>
+
+<p>
+
+<strong> Dear Pramitaaa❤️🙌</strong>
+<br><br>
+
+I am really sorry for disturbing you again 😔
+
+<br><br>
+
+I know I already confessed my feelings before,
+and maybe I bothered you many times.
+
+<br><br>
+
+But this time I just want to speak honestly
+from my heart.
+
+<br><br>
+
+🐼 STILL:
+
+<br>
+
+"I admire you quietly 💗"
+
+<br><br>
+
+Please give me 2 minutes...
+
+</p>
+
+<button class="yes" onclick="next()">Start 💖</button>
+
+</div>
+
+
+<script>
+
+let step=0;
+let yes=0;
+
+function next(){
+
+step++;
+
+if(step==1){
+
+card.innerHTML=`
+
+<div class="emoji">
+🌸
+</div>
+
+<p>
+
+I know you said no before
+because our caste is different.
+
+<br><br>
+
+Maybe I am not perfect.
+
+<br>
+
+Maybe my skin is brown.
+
+<br><br>
+
+But whenever I see you...
+
+<br>
+
+My heart becomes soft
+and everything feels peaceful.
+Whenever i saw you insecure,i just felt scattered😣
+
+<br><br>
+
+Your voice,
+your presence,
+your smile
+
+mean a lot to me.
+
+<br><br>
+
+<strong>Question 1</strong>
+
+<br><br>
+
+Do you believe
+feelings can be pure
+even if everything is not perfect?
+
+</p>
+
+<button class="yes" onclick="yesBtn()">Yes</button>
+<button class="no" onclick="noBtn()">No</button>
+
+`;
+
+}
+
+else if(step==2){
+
+card.innerHTML=`
+
+<div class="emoji">
+💖
+</div>
+
+<p>
+
+I am sorry
+for proposing many times.
+
+<br><br>
+
+It was never to pressure you.
+
+<br>
+
+It was only because
+my feelings never disappeared.
+
+<br><br>
+
+Even today
+
+when I see you
+
+I silently feel happy.
+
+<br><br>
+
+<strong>Question 2</strong>
+
+<br><br>
+
+Can someone
+still be special to you
+
+even if they are imperfect?
+
+</p>
+
+<button class="yes" onclick="yesBtn()">Yes</button>
+<button class="no" onclick="noBtn()">No</button>
+
+`;
+
+}
+
+else if(step==3){
+
+card.innerHTML=`
+
+<div class="emoji">
+✨
+</div>
+
+<p>
+
+I respect your decision.
+
+<br><br>
+
+I respect your comfort.
+
+<br><br>
+
+But I wanted you to know
+
+my feelings were always real.
+
+<br><br>
+
+You are someone
+
+who made my heart gentle.
+
+<br><br>
+
+<strong>Question 3</strong>
+
+<br><br>
+
+Would you allow me
+
+to stay in your life
+
+at least as someone
+
+who truly cares?
+
+</p>
+
+<button class="yes" onclick="yesBtn()">Yes</button>
+<button class="no" onclick="noBtn()">No</button>
+
+`;
+
+}
+
+else{
+
+finish();
+
+}
+
+}
+
+
+function yesBtn(){
+
+yes++;
+
+next();
+
+}
+
+function noBtn(){
+
+next();
+
+}
+
+
+function finish(){
+
+if(yes>=2){
+
+card.innerHTML=`
+
+<div class="emoji">
+💞
+</div>
+
+<p>
+
+Thank you for reading.
+
+<br><br>
+
+I am truly sorry
+for disturbing you again.
+
+<br><br>
+
+But my feelings
+were always honest.
+
+<br><br>
+
+No pressure.
+
+No force.
+but the way you ignored my hurts a lot🙌,AM I that much bad to you ??
+
+<br><br>
+
+Just respect
+and care.
+
+<br><br>
+
+You will always
+be special to me.
+
+</p>
+
+`;
+
+}
+
+else{
+
+card.innerHTML=`
+
+<div class="emoji">
+🌷
+</div>
+
+<p>
+
+Thank you for being honest.
+
+<br><br>
+
+I respect your feelings.
+
+<br><br>
+
+I will not disturb you again.
+
+<br><br>
+
+I wish you happiness always.
+
+</p>
+
+`;
+
+}
+
+}
+
+
+</script>
+
+</body>
+</html>
